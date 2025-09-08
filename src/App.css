@@ -1,0 +1,136 @@
+/* #root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+} */
+
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+
+/* Header title font size */
+.navbar-brand-custom {
+  font-size: 2rem;
+}
+
+/* Header fixed styles */
+.header-fixed {
+  position: fixed;       /* 画面に固定 */
+  top: 0;                /* 上端に配置 */
+  left: 0;               /* 左端に配置 */
+  width: 100%;           /* 横幅いっぱい */
+  background-color: #ffffff; /* 背景色 */
+  padding: 1rem 2rem;    /* 上下1rem、左右2remの余白 */
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* 影で浮き上がらせる */
+  z-index: 1000;         /* 他の要素より前面に */
+}
+
+/* Aboutページ用スタイル */
+.about-container {
+  padding: 2rem; /* 内側余白 */
+  text-align: left;
+  font-family: "Yu Gothic", "Hiragino Kaku Gothic Pro", "Meiryo", sans-serif; /* 日本語向けフォント */
+  line-height: 1.8; /* 行間を広めに */
+  color: #1f2937; /* グレー寄りの文字色 */
+}
+
+.about-container h2 {
+  font-size: 2rem; /* タイトルサイズ */
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.about-container p {
+  font-size: 1rem; /* 段落の文字サイズ */
+  margin-bottom: 0.75rem; /* 段落間の余白 */
+  word-break: break-word; /* 長い文字列でも折り返す */
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 80vh;
+  background-image: url('/images/hero.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.5), rgba(0,0,0,0.2));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 1rem;
+}
+
+.hero-title {
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+/* Bootstrap ユーティリティで代用可能 */
+/*
+.hero-buttons .btn {
+  margin: 0.5rem;
+  padding: 0.75rem 2rem;
+  font-size: 1.25rem;
+}
+*/
+
+/* Bootstrap ユーティリティで代用可能 */
+/*
+.home-content {
+  padding: 4rem 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+*/
+
+/* Bootstrap ユーティリティで代用可能 */
+/*
+.home-content p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+*/
+
+/* Bootstrap ユーティリティで代用可能 */
+/*
+.card-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+*/
+
+/* Bootstrap ユーティリティで代用可能 */
+/*
+.card {
+  flex: 1 1 250px;
+  max-width: 300px;
+  padding: 2rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+*/
